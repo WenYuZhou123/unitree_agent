@@ -1,0 +1,15 @@
+services:
+  unitree-robot-agent:
+    build:
+      context: ./robot-agent
+    image: unitree-robot-agent:local
+    platform: linux/arm64
+    network_mode: host
+    ipc: host
+    restart: unless-stopped
+    cap_add:
+      - NET_RAW
+    env_file:
+      - .env
+    volumes:
+      - ${UNITREE_STATE_DIR_HOST:-/var/lib/unitree-agent}:/var/lib/unitree-agent

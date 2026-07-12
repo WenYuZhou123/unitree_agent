@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+# Install root-owned (0750) and allow only the b2 listener service account to
+# execute this wrapper through a narrowly scoped sudoers rule.
+/usr/bin/systemctl poweroff

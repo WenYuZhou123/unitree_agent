@@ -1,0 +1,10 @@
+b2_app_listener:
+  ros__parameters:
+    # Replace each placeholder with an existing Jetson-local command. Values are
+    # never supplied by the network and must be owned by the robot administrator.
+    command_1: "/home/jetson/dog/start_all_nav.sh"
+    command_2: "/home/jetson/dog/start_waypoint_task1.sh"
+    command_3: ""
+    command_4: "sudo -n /usr/local/sbin/unitree-safe-poweroff"
+    command_5: ""
+    command_6: ""

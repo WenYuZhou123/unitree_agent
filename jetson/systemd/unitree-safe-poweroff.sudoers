@@ -1,0 +1,2 @@
+# Replace jetson with the account that runs b2_app_listener.
+jetson ALL=(root) NOPASSWD: /usr/local/sbin/unitree-safe-poweroff
